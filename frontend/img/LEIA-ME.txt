@@ -1,0 +1,2 @@
+Adicione nesta pasta a imagem principal da moto elétrica com o nome moto-hero.jpg.
+A página utiliza esse arquivo como imagem de fundo da seção principal.

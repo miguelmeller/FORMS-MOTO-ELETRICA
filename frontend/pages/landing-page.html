@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VOLT ELECTRIC | O futuro da mobilidade</title>
+    <link rel="stylesheet" href="../styles/landing.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <a class="logo" href="#inicio" aria-label="VOLT ELECTRIC - Início">
+        <span class="logo-principal">VOLT<span class="ponto">.</span></span>
+        <span class="logo-secundario">ELECTRIC</span>
+      </a>
+
+      <nav class="menu">
+        <a href="#inicio">Início</a>
+        <a href="#marca">A marca</a>
+        <a href="#inscricao">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="destaque" id="inicio">
+        <div class="conteudo-destaque">
+          <p class="chamada">VOLT ELECTRIC</p>
+          <h1>O futuro da mobilidade começa aqui.</h1>
+          <a class="botao botao-contorno" href="#inscricao">Quero conhecer</a>
+        </div>
+      </section>
+
+      <section class="apresentacao" id="marca">
+        <div class="texto-apresentacao">
+          <p class="etiqueta">MOBILIDADE ELÉTRICA</p>
+          <h2>Uma nova maneira de seguir em frente.</h2>
+          <p>
+            Conheça uma nova experiência de mobilidade. Deixe seus dados e entre
+            em contato com a VOLT ELECTRIC para saber mais sobre nossas motos.
+          </p>
+        </div>
+      </section>
+
+      <section class="captacao" id="inscricao">
+        <div class="conteudo-captacao">
+          <p class="etiqueta">FALE COM A VOLT</p>
+          <h2>Quer conhecer nossas motos?</h2>
+          <p>
+            Preencha seus dados para receber mais informações sobre nossos
+            lançamentos.
+          </p>
+
+        <form action="http://localhost:3000/inscrever" method="post" class="formulario">
+
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input 
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Digite seu nome"
+            required
+            />
+
+          </div>
+
+          <div class="campo">
+            <label for="email">Email</label>
+            <input 
+            type="text"
+            id="email"
+            name="email"
+            placeholder="Digite seu email"
+            required
+            />
+          </div>
+
+          <button type="submit">Cadastre-se</button>
+        </form>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <p>VOLT<span class="ponto">.</span> ELECTRIC</p>
+      <p>O futuro da mobilidade começa aqui.</p>
+    </footer>
+  </body>
+</html>

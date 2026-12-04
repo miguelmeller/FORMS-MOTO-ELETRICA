@@ -1,0 +1,185 @@
+/* Configurações gerais */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #17191b;
+  background-color: #f2f3f2;
+}
+
+/* Cabeçalho */
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 5%;
+  background-color: #ffffff;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  color: #17191b;
+  text-decoration: none;
+}
+
+.logo-principal {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.logo-secundario {
+  margin-top: 4px;
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.ponto {
+  color: #a8c832;
+}
+
+.link-voltar {
+  color: #333638;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.link-voltar:hover {
+  color: #829f1e;
+}
+
+/* Conteúdo principal */
+.principal {
+  padding: 55px 5% 70px;
+}
+
+.introducao {
+  max-width: 650px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.etiqueta {
+  color: #829f1e;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.introducao h1 {
+  margin: 12px 0;
+  font-size: 34px;
+  font-weight: normal;
+}
+
+.introducao p {
+  color: #62686a;
+  line-height: 1.6;
+}
+
+/* Formulário */
+
+/* ----------- */
+
+/* Rodapé */
+.rodape {
+  padding: 25px 5%;
+  background-color: #17191b;
+  color: #ffffff;
+  text-align: center;
+  font-size: 12px;
+}
+
+.rodape p {
+  margin: 6px 0;
+}
+
+/*formulario*/
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(181, 181, 181);
+}
+
+.formulario{
+    background-color: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.299);
+}
+
+
+
+.formulario p{
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.campo{
+    margin-top: 18px;
+}
+
+.campo label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo select{
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+}
+
+.campo input[type='radio']{
+    width: auto;
+}
+
+.opcao{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.formulario button{
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    background-color: #17191b;
+    color: white;
+    
+}
+
+.formulario input:focus{
+  outline: none;
+  border-color: #a8c832;
+  box-shadow: 0 0 0 3px rgba(168, 200, 50, 0.2);
+}
+
+.formulario button:hover{
+    background-color: gray;
+    
+    
+}
+
+
+
+

@@ -1,0 +1,233 @@
+/* Configurações gerais da página */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #17191b;
+  background-color: #f2f3f2;
+}
+
+/* Cabeçalho e navegação */
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 5%;
+  background-color: #f2f3f2;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  color: #17191b;
+  text-decoration: none;
+}
+
+.logo-principal {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.logo-secundario {
+  margin-top: 4px;
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.ponto {
+  color: #a8c832;
+}
+
+.menu {
+  display: flex;
+  gap: 30px;
+}
+
+.menu a {
+  color: #333638;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.menu a:hover {
+  color: #829f1e;
+}
+
+/* Seção principal */
+.destaque {
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  padding: 60px 5%;
+  color: #ffffff;
+
+  background-image:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.12)),
+    url("../img/moto-hero.png");
+  background-position: center;
+  background-size: cover;
+  background-color: #17191b;
+}
+
+.conteudo-destaque {
+  max-width: 520px;
+}
+
+.chamada,
+.etiqueta {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.chamada {
+  color: #b5d334;
+}
+
+.destaque h1 {
+  margin: 15px 0 28px;
+  font-size: 48px;
+  font-weight: normal;
+  line-height: 1.12;
+}
+
+.botao {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.botao:hover {
+  border-color: #b5d334;
+  background-color: #b5d334;
+  color: #17191b;
+}
+
+/* Apresentação da marca */
+.apresentacao {
+  padding: 75px 8%;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.texto-apresentacao {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.etiqueta {
+  color: #829f1e;
+}
+
+.apresentacao h2,
+.captacao h2 {
+  margin: 12px 0;
+  font-size: 32px;
+  font-weight: normal;
+}
+
+.apresentacao p,
+.captacao p {
+  line-height: 1.7;
+  color: #62686a;
+}
+
+/* Seção reservada para o formulário */
+.captacao {
+  padding: 75px 8%;
+  background-color: #e8ebea;
+  text-align: center;
+}
+
+.conteudo-captacao {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+/* Insira a estilização do formulário aqui */
+
+/* ------------------------------ */
+
+/* Rodapé */
+.rodape {
+  padding: 25px 5%;
+  background-color: #17191b;
+  color: #ffffff;
+  text-align: center;
+  font-size: 12px;
+}
+
+.rodape p {
+  margin: 6px 0;
+}
+
+/* Estilização do Formulário */
+.formulario {
+  max-width: 400px;
+  margin: 30px auto 0;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.campo {
+  margin-bottom: 18px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #17191b;
+}
+
+.campo input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #17191b;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo input:focus {
+  outline: none;
+  border-color: #a8c832;
+  box-shadow: 0 0 0 3px rgba(168, 200, 50, 0.2);
+}
+
+.formulario button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #17191b;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.formulario button:hover {
+  color: gray;
+}
